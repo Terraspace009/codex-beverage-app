@@ -1,0 +1,33 @@
+{
+  "dataset": "cleaned_zone_data.csv",
+  "rows_used": 29975,
+  "features_used": [
+    "age_group",
+    "gender",
+    "zone",
+    "occupation",
+    "income_levels",
+    "consume_frequency(weekly)",
+    "current_brand",
+    "preferable_consumption_size",
+    "awareness_of_other_brands",
+    "reasons_for_choosing_brands",
+    "flavor_preference",
+    "purchase_channel",
+    "packaging_preference",
+    "health_concerns",
+    "typical_consumption_situations"
+  ],
+  "target": "price_range",
+  "metrics": {
+    "accuracy": 0.9160967472894078,
+    "f1_weighted": 0.9160912100121434
+  },
+  "classes": [
+    "100-150",
+    "150-200",
+    "200-250",
+    "50-100"
+  ],
+  "model_out": "models\\best_model.pkl"
+}
